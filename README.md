@@ -1,16 +1,17 @@
-## Hi there 👋
+# Bienvenido Kenya Tours & Safaris
 
-<!--
-**bienvenidokenya/bienvenidokenya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Nairobi-based safari operator running group-joining and private safaris across Kenya, Tanzania and Uganda.
 
-Here are some ideas to get you started:
+**Website:** [bienvenidokenyasafaris.com](https://bienvenidokenyasafaris.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Popular safaris
+
+- [Masai Mara safaris](https://bienvenidokenyasafaris.com/booking/masai-mara-national-reserve/) - big cats and the Great Migration (July to October)
+- [3-day Samburu safari](https://bienvenidokenyasafaris.com/booking/3-days-samburu-national-reserve/) - the special five of Kenya's dry north
+- [Kenya safari packages](https://bienvenidokenyasafaris.com/kenya-safaris/) - Amboseli, Tsavo, Lake Nakuru, Naivasha
+- [Kenya and Tanzania safaris](https://bienvenidokenyasafaris.com/kenya-tanzania-safaris/) - Mara, Serengeti and Ngorongoro on one trip
+- [Gorilla trekking](https://bienvenidokenyasafaris.com/gorilla-trekking-safari/) - mountain gorillas in Bwindi, Uganda
+
+## About us
+
+Read more [about Bienvenido Kenya Tours & Safaris](https://bienvenidokenyasafaris.com/about/).
